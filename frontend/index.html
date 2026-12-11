@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitPay — Cicilan Aman untuk UMKM</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;background:#0b1020;color:#eef1ff}
+  main{max-width:560px;margin:0 auto;padding:32px 20px}
+  h1{font-size:34px;margin:0 0 4px} .tag{color:#9fb0ff;margin-bottom:24px}
+  .card{background:#151b33;border:1px solid #26305a;border-radius:16px;padding:20px;margin:16px 0}
+  label{display:block;font-size:13px;color:#9fb0ff;margin:12px 0 4px}
+  input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #26305a;background:#0b1020;color:#fff}
+  button{width:100%;padding:14px;margin-top:16px;border:0;border-radius:12px;background:#5b7cff;color:#fff;font-size:16px;font-weight:600}
+  .bar{height:12px;background:#26305a;border-radius:6px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:#37d99a;width:40%}
+  small{color:#9fb0ff}
+</style>
+</head>
+<body>
+<main>
+  <h1>🛰️ OrbitPay</h1>
+  <div class="tag">Installment-safe invoice escrow for small merchants, on Stellar.</div>
+
+  <div class="card">
+    <strong>Invoice #0 — Toko Berkah → Bu Sari</strong>
+    <p>Stock order · 1,000 testnet USDC · due in 6 days</p>
+    <div class="bar"><i></i></div>
+    <p><small>400 / 1,000 paid in installments · held safely in escrow until delivery is confirmed</small></p>
+    <label>Pay an installment (USDC)</label>
+    <input inputmode="decimal" placeholder="100">
+    <button>Pay installment</button>
+    <p><small>Demo UI — contract wiring lands with the testnet deployment.
+    Payment links are SEP-7 URIs, scannable by any Stellar wallet.</small></p>
+  </div>
+
+  <div class="card">
+    <strong>How it protects both sides</strong>
+    <p>🧾 Seller issues an invoice &amp; shares a QR payment link.<br>
+    💸 Buyer pays cicilan into escrow — never straight to the seller.<br>
+    📦 Delivery confirmed → seller paid in full.<br>
+    ⏰ Expires underfunded → every payer refunded exactly.</p>
+  </div>
+</main>
+</body>
+</html>
