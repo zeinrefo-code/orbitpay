@@ -27,7 +27,7 @@ OrbitPay is a Soroban escrow contract built around how UMKM actually pay:
 
 ## Contract
 
-`contracts/orbitpay` — Soroban (Rust, soroban-sdk 23).
+`contracts/orbitpay` — Soroban (Rust, soroban-sdk 25).
 
 | Function | Who | What |
 | --- | --- | --- |

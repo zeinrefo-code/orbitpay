@@ -3,7 +3,7 @@ resolver = "2"
 members = ["contracts/orbitpay"]
 
 [workspace.dependencies]
-soroban-sdk = "23"
+soroban-sdk = "25"
 
 [profile.release]
 opt-level = "z"
